@@ -30,6 +30,6 @@
 * [URJC](https://www.urjc.es/)
 * [Laboratorios URJC](https://labs.eif.urjc.es/)
 # Autor
-* [Lucía Izquierdo Riolobos](https://github.com/luciaizq)
+* [_Lucía Izquierdo Riolobos_](https://github.com/luciaizq)
 # Licencia
 ![](https://github.com/luciaizq/LTAW-Practicas/blob/main/attribution-share-alike-creative-commons-license.png)
