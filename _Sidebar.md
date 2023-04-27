@@ -1,4 +1,4 @@
-[Situar aquí enlace a la página principal](https://github.com/luciaizq/LTAW-Practicas.wiki.git)
+[Perfil](https://github.com/luciaizq)
 ## Documentación
 * Práctica 1
 * Práctica 2
