@@ -13,7 +13,7 @@ El front-end consiste en una tienda de videojuegos, en la que la página princip
 Al clicar en cualquiera de estos dispositivos, nos aparecerá otra página con diferentes juegos y para saber la información de cualquiera de ellos solo hay que clicar en cualquiera de ellos. Si queremos volver a la página principal solo hay que presionar el botón superior de la derecha que pone "volver a la tienda".
 ## Manual de usuario
 1. El primer paso será [instalar](https://nodejs.org/en) nodejs en el ordenador si no lo tiene previamente instalado.
-![https://github.com/luciaizq/LTAW-Practicas/blob/main/P1/paso%201.png?raw=true](1)
+
 2. Después deberá descargar la carpeta P1.
 3. Abrirá el un terminal en la carpeta tienda (dentro de la P1) y tendrá que introducir la siguiente línea de código: _**node tienda.js**_
 4. Por último deberá escribir en el navegador _**localhost: 9000**_.
