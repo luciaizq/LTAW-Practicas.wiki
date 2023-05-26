@@ -12,5 +12,6 @@
 ## Mejoras
 He añadido estilo a cada una de las páginas HTML con css.
 ## Autor
-Lucía Izquierdo Rilobos
-## Licencia
+* [_Lucía Izquierdo Riolobos_](https://github.com/luciaizq)
+# Licencia
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/attribution-share-alike-creative-commons-license.png)
