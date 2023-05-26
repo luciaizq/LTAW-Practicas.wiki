@@ -2,7 +2,7 @@
 * Servidor Web
 * Navegador
 * Manual de usuario
-* Mejoras
+* [Mejoras](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#mejoras)
 * Autor
 * Licencia
 # Documentación técnica
