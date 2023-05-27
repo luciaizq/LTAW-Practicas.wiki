@@ -1,4 +1,4 @@
-[Perfil](https://github.com/luciaizq)
+[Página principal](https://github.com/luciaizq/LTAW-Practicas/wiki)
 ## Documentación
 * [Práctica 1](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)
 * [Práctica 2](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-2)
