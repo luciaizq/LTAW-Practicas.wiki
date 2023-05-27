@@ -1,3 +1,4 @@
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/wiki4.jpeg)
 # Índice
 * [Documentación técnica](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-4/_edit#documentaci%C3%B3n-t%C3%A9cnica)
 * [Manual de usuario](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-4/_edit#manual-de-usuario)
