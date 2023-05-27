@@ -4,7 +4,7 @@
 * [Autor](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-4/_edit#autor)
 * [Licencia](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-4/_edit#licencia)
 ## Documentación técnica
-He convertido el servidor chat en una aplicación nativa con electron. La interfaz gráfica del servidor muestra distinta información como puede ser la versión node y la versión del chrome. Además al lado se muestra un botón de prueba y los mensajes que los usuarios mandan.
+He convertido el servidor chat en una aplicación nativa con electron. La interfaz gráfica del servidor muestra distinta información como puede ser la versión node y la versión del chrome. Además al lado se muestra un botón de prueba.
 ## Manual de usuario
 * El primer paso será [instalar](https://nodejs.org/en) nodejs en el ordenador si no lo tiene previamente instalado.
 * Después deberá descargar la carpeta P4.
