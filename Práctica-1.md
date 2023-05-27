@@ -16,8 +16,8 @@ Al clicar en cualquiera de estos dispositivos, nos aparecerá otra página con d
 
 ![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso1.png)
 2. Después deberá descargar la carpeta P1.
-3. Abrirá el un terminal en la carpeta tienda (dentro de la P1) y tendrá que introducir la siguiente línea de código: _**node tienda.js**_
-4. Por último deberá escribir en el navegador _**localhost: 9000**_.
+3 Abrirá el un terminal en la carpeta tienda (dentro de la P1) y tendrá que introducir la siguiente línea de código: _**node tienda.js**_
+4. Por úlimo deberá escribir en el navegador _**localhost: 9000**_.
 ## Mejoras
 He añadido estilo a cada una de las páginas HTML con css y un botón de vuelta a la página principal
 ## Autor
