@@ -22,7 +22,7 @@ El front-end consiste una página de chat en la que aparecen los mensajes enviad
 ## Manual de usuario
 * El primer paso será [instalar](https://nodejs.org/en) nodejs en el ordenador si no lo tiene previamente instalado.
 * Después deberá descargar la carpeta P3.
-* Abrirá el un terminal en la carpeta tienda (dentro de la P1) y tendrá que introducir los siguientes comandos: 
+* Abrirá el un terminal en la carpeta chat(dentro de la P3) y tendrá que introducir los siguientes comandos: 
 > npm install
 
 > npm i colors
