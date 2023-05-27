@@ -24,7 +24,10 @@ He convertido el servidor chat en una aplicación nativa con electron. La interf
 > npm i websocket
 
 * Tiene que escribir en la terminal: _**npm start**_. Así se iniciará el servidor de la aplicación chat.
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso.1.jpeg)
 * Una vez iniciado el servidor de la aplicación chat, deberá abrir un navegador y esribir la dirección IP que nos muestra la aplicación.
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso.2.jpeg)
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso.3.jpeg)
 ## Autor
 * [_Lucía Izquierdo Riolobos_](https://github.com/luciaizq)
 # Licencia
