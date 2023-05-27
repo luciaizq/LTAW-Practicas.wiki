@@ -34,7 +34,9 @@ El front-end consiste una página de chat en la que aparecen los mensajes enviad
 > npm i socket.io
 
 * Tiene que escribir en la terminal: **_chat-server.js_**
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso2.jpeg)
 * Por úlimo deberá escribir en el navegador _**localhost: 9000**_.
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso3.jpeg)
 ## Mejoras
 He añadido un tono de mensaje, que suena cada vez que se recibe un mensaje enviado por un usuario. Se pueden conectar varios usuarios y escribir el nombre que ellos deseen.
 ## Autor
