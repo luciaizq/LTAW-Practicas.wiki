@@ -1,3 +1,4 @@
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/wiki1.jpeg)
 # Índice
 * [Servidor Web](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#servidor-web)
 * [Navegador](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#navegador)
