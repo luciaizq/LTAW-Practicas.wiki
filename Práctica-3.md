@@ -1,23 +1,42 @@
 # Índice
-* [Servidor Web](https://github.com/luciaizq/LTAW-Practicas/wiki/_new#servidor-web)
-* [Navegador](https://github.com/luciaizq/LTAW-Practicas/wiki/_new#navegador)
-* [Manual de usuario](https://github.com/luciaizq/LTAW-Practicas/wiki/_new#manual-de-usuario)
-* [Mejoras](https://github.com/luciaizq/LTAW-Practicas/wiki/_new#mejoras)
-* [Autor](https://github.com/luciaizq/LTAW-Practicas/wiki/_new#autor)
-* [Licencia](https://github.com/luciaizq/LTAW-Practicas/wiki/_new#licencia)
+* [Servidor Web](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#servidor-web)
+* [Cliente](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#cliente)
+* [Front-End](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#front-end)
+* [Manual de usuario](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#manual-de-usuario)
+* [Mejoras](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#mejoras)
+* [Autor](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#autor)
+* [Licencia](https://github.com/luciaizq/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#licencia)
 # Documentación técnica
+# Back-end
 ## Servidor Web
-Utilizamos nodejs para implementar nuestro servidor web. Tenemos una página principal y una página de error para que en el caso de que se intente acceder a una página no existente salte.
-## Navegador
-El front-end consiste en una tienda de videojuegos, en la que la página principal corresponde a tienda HTML. Esta tienda ofrece distintos juegos para tres dispositivos diferentes: play station, nintendo switch y ordenador.
-Al clicar en cualquiera de estos dispositivos, nos aparecerá otra página con diferentes juegos y para saber la información de cualquiera de ellos solo hay que clicar en cualquiera de ellos. Si queremos volver a la página principal solo hay que presionar el botón superior de la derecha que pone "volver a la tienda".
+Importamos las siguientes dependencias dentro del servidor: http, express, colors, socket.io.
+Declaramos el puerto donde el servidor (9000). 
+El servidor responderá a los siguientes comandos enviados por los clientes: /help, /list, /hello, /date, /hour.
+
+## Cliente
+En el fichero del cliente declaramos distintas variables como el nombre de los usuarios que se conectan.
+También declaramos la función de audio de manera que al recibir un mensaje suene un tono.
+También he declarado la constante de msg_entry, que son los mensajes que se envían.
+## Front-End
+El front-end consiste una página de chat en la que aparecen los mensajes enviados por los usuarios.
 ## Manual de usuario
 * El primer paso será [instalar](https://nodejs.org/en) nodejs en el ordenador si no lo tiene previamente instalado.
-* Después deberá descargar la carpeta P1.
-* Abrirá el un terminal en la carpeta tienda (dentro de la P1) y tendrá que introducir la siguiente línea de código: _**node tienda.js**_
+* Después deberá descargar la carpeta P3.
+* Abrirá el un terminal en la carpeta tienda (dentro de la P1) y tendrá que introducir los siguientes comandos: 
+> npm install
+
+> npm i colors
+
+> npm i express
+
+> npm i http
+
+> npm i socket.io
+
+* Tiene que escribir en la terminal: **_chat-server.js_**
 * Por úlimo deberá escribir en el navegador _**localhost: 9000**_.
 ## Mejoras
-He añadido estilo a cada una de las páginas HTML con css y un botón de vuelta a la página principal
+He añadido un tono de mensaje, que suena cada vez que se recibe un mensaje enviado por un usuario. Se pueden conectar varios usuarios y escribir el nombre que ellos deseen.
 ## Autor
 * [_Lucía Izquierdo Riolobos_](https://github.com/luciaizq)
 # Licencia
