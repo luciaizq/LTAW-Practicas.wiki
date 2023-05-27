@@ -14,7 +14,7 @@ Al clicar en cualquiera de estos dispositivos, nos aparecerá otra página con d
 ## Manual de usuario
 * El primer paso será [instalar](https://nodejs.org/en) nodejs en el ordenador si no lo tiene previamente instalado.
 
-![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso1.png)
+![](https://github.com/luciaizq/LTAW-Practicas/blob/main/paso-1.jpeg)
 * Después deberá descargar la carpeta P1.
 * Abrirá el un terminal en la carpeta tienda (dentro de la P1) y tendrá que introducir la siguiente línea de código: _**node tienda.js**_
 * Por úlimo deberá escribir en el navegador _**localhost: 9000**_.
